@@ -1,0 +1,14 @@
+/home/anushka312/coincraft/target/wasm32-wasip1/release/deps/serde-8802cb7e2f1868f9.d: /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/anushka312/coincraft/target/wasm32-wasip1/release/build/serde-d3d3408a78fed23a/out/private.rs
+
+/home/anushka312/coincraft/target/wasm32-wasip1/release/deps/libserde-8802cb7e2f1868f9.rlib: /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/anushka312/coincraft/target/wasm32-wasip1/release/build/serde-d3d3408a78fed23a/out/private.rs
+
+/home/anushka312/coincraft/target/wasm32-wasip1/release/deps/libserde-8802cb7e2f1868f9.rmeta: /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/anushka312/coincraft/target/wasm32-wasip1/release/build/serde-d3d3408a78fed23a/out/private.rs
+
+/home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/anushka312/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/anushka312/coincraft/target/wasm32-wasip1/release/build/serde-d3d3408a78fed23a/out/private.rs:
+
+# env-dep:OUT_DIR=/home/anushka312/coincraft/target/wasm32-wasip1/release/build/serde-d3d3408a78fed23a/out

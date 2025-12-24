@@ -1,0 +1,24 @@
+version: 8
+
+apps:
+  $00: n/${escrow_app_id}/${escrow_app_vk}
+
+private_inputs:
+  $00: "${escrow_utxo}"
+
+ins:
+  - utxo_id: ${escrow_utxo}
+    charms: {}
+
+outs:
+  - address: ${freelancer_addr}
+    charms:
+      $00:
+        ticker: ESCROVIA
+        remaining: ${freelancer_paid}
+
+  - address: ${platform_addr}
+    charms:
+      $00:
+        ticker: ESCROVIA
+        remaining: ${platform_fee}
